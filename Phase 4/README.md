@@ -88,7 +88,7 @@ Classes: ___
 Images (train / valid / test): ___ / ___ / ___
 
 
-DAY 13: IoU (INTERSECTION OVER UNION)
+##DAY 13: IoU (INTERSECTION OVER UNION)
 
 Concept: IoU is the overlap area divided by the union area. 1 is a perfect match, 0 is no overlap, and 0.5 is the usual cutoff for a correct detection.
 
@@ -120,7 +120,7 @@ Important commands:
 Result: Slightly shifted boxes scored high (HIT), a badly shifted box was a MISS, and a box with no overlap scored exactly 0.
 
 
-DAY 14: NON-MAXIMUM SUPPRESSION (NMS)
+##DAY 14: NON-MAXIMUM SUPPRESSION (NMS)
 
 Concept: A detector outputs several boxes for one object. NMS keeps the highest confidence box, removes others that overlap it above a threshold, and repeats.
 
@@ -154,7 +154,7 @@ Result: At threshold 0.5, 9 boxes became 3 (one per weed), matching torchvision.
 Watch out: A threshold that is too low merges neighbouring plants, and one that is too high leaves duplicates.
 
 
-DAY 15: PRE-TRAINED YOLOv8 INFERENCE
+##DAY 15: PRE-TRAINED YOLOv8 INFERENCE
 
 Concept: Ultralytics packages YOLOv8 for loading, predicting and training. Sizes n, s, m, l and x trade accuracy for speed and memory. Nano is the safe choice on a free T4.
 
@@ -195,7 +195,7 @@ Key learnings:
 2. COCO weights do not know weeds or crop diseases, so custom training is needed.
 
 
-DAY 16: CUSTOM TRAINING AND COUNTING (WEED STEMS)
+##DAY 16: CUSTOM TRAINING AND COUNTING (WEED STEMS)
 
 Concept: Custom detection needs labelled images and a data.yaml with the train and val paths and class names. Fine-tuning starts from pre-trained weights, so 20 epochs can work on a small dataset. Counting detections per image gives a simple proxy (weed pressure here, yield for fruit).
 
