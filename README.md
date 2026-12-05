@@ -1,8 +1,13 @@
 PROJECT DETAILS
 
 Institution: KJ Somaiya School of Engineering
+
 Mentor: Dr. Smita Sankhe
+
+
 Member 1: Shreshta Nagaraju
+
+
 Member 2: Manjushree Gandham
 
 
@@ -16,28 +21,42 @@ The project follows one story. We start by predicting crop yield with simple mod
 ENVIRONMENT
 
 Platform: Google Colab
+
 Hardware: Days 1 to 4 run on a free CPU runtime. Days 5 to 16 use a T4 GPU. Set it with Runtime, then Change runtime type, then T4 GPU.
+
 Language: Python 3
 
 
 PROJECT STRUCTURE
 
 Phase 1 ML Fundamentals
+
 Day 1 Foundations of ML and math essentials
+
 Day 2 Regression models and optimization
+
 Day 3 Classification fundamentals
+
 Day 4 Model evaluation and regularization
 
 Phase 2 Deep Learning
+
 Day 5 Tensors and autograd
+
 Day 6 Multi Layer Perceptron for soil type classification
+
 Day 7 Adam, Dropout and Batch Normalisation
+
 Day 8 Custom Dataset and DataLoader
 
 Phase 3 Computer Vision
+
 Day 9 Shallow CNN for healthy versus diseased leaves
+
 Day 10 Residual block, ResNet
+
 Day 11 Transfer learning with ResNet18
+
 Day 12 Class imbalance and weighted loss
 
 Phase 4 Object Detection
@@ -76,10 +95,17 @@ Roboflow Universe Weed Stems v1 for Day 16.
 HOW TO RUN
 
 1. Open Google Colab and upload the notebook for the day.
+
+  
 2. Set the runtime. Use CPU for Days 1 to 4 and T4 GPU for the later days.
-3. Run the cells in order.
-4. For Days 15 and 16, run pip install ultralytics first.
-5. To use real data, download the dataset from Kaggle or Roboflow, upload it to Colab and load it as shown in that day's section.
+
+  
+ 3.Run the cells in order.
+ 
+ 4.For Days 15 and 16, run pip install ultralytics first.
+
+ 
+ 5.To use real data, download the dataset from Kaggle or Roboflow, upload it to Colab and load it as shown in that day's section.
 
 
 WHAT WE LEARNED
@@ -97,6 +123,9 @@ Counts from object detection miss hidden or overlapping plants, so they are esti
 TEAM
 
 Member 1: Shreshta Nagaraju
+
 Member 2: Manjushree Gandham
+
 Mentor: Dr. Smita Sankhe
+
 Institution: KJ Somaiya School of Engineering
